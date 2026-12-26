@@ -46,7 +46,7 @@ Channel, branch and customer breakdowns are produced by the SQL queries. Interpr
 
 ## How to run
 1. Open the `Banking_operations` database in DBeaver.
-2. Open `sql/business_analysis.sql`.
+2. Open `business_analysis.sql`.
 3. Execute each numbered query separately.
 4. Review the result grid against the business question.
 
