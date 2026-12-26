@@ -35,7 +35,7 @@ Key relationships:
 
 ## Results recorded during execution
 - 20 transactions: 16 completed, 2 pending and 2 failed.
-- Total transaction value: ₹2,92,500; completion rate: 80%.
+- Total recorded transaction value: ₹2,92,500; completion rate: 80%.
 - 8 accounts: 7 active and 1 closed.
 - Active current-account balance: ₹5,55,000.
 - Active savings-account balance: ₹2,46,000.
